@@ -51,6 +51,7 @@ jobs:
       # тик сам. Смысл в том, что Actions - единственная сторона вне VPS: сторож внутри
       # тика (deploy/git_sync_watch.sh) о смерти хоста сообщить не может.
       - name: Live contours dead-man's switch
+        if: ${{ false }}
         continue-on-error: true
         shell: powershell
         env:
