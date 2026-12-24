@@ -10,8 +10,8 @@
                  "max_drawdown_soft_pct":  16,
                  "max_drawdown_hard_pct":  35
              },
-    "balance_usd":  8815.79,
-    "equity_usd":  8876.39,
+    "balance_usd":  8847.9,
+    "equity_usd":  8852.65,
     "peak_equity_usd":  10269.04,
     "day_start_equity_usd":  8817.29,
     "day_start_date_utc":  "2026-12-24",
@@ -21,10 +21,10 @@
                                "id":  "T73",
                                "symbol":  "LINK-USDT",
                                "side":  "long",
-                               "qty":  221.2042,
+                               "qty":  110.6021,
                                "qty_initial":  221.2042,
                                "entry_price":  7.729318,
-                               "stop":  7.53,
+                               "stop":  7.729318,
                                "stop0":  7.53,
                                "tp1":  8.028295,
                                "entry_utc":  "2026-12-24 00:21",
@@ -32,13 +32,19 @@
                                "risk_usd":  44.09,
                                "notional_usd":  1709.76,
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
-                               "tp1_done":  false,
-                               "fees_usd":  0.940366694770811,
-                               "funding_usd":  0,
+                               "tp1_done":  true,
+                               "fees_usd":  1.428737152301536,
+                               "funding_usd":  0.2582654152806,
                                "legs":  [
-
+                                            {
+                                                "part":  "TP1",
+                                                "qty":  110.6021,
+                                                "price":  8.028295,
+                                                "utc":  "2026-12-24 15:10",
+                                                "pnl":  33.07
+                                            }
                                         ],
-                               "mfe_px":  7.802,
+                               "mfe_px":  8.1,
                                "mae_px":  7.688,
                                "thesis":  {
                                               "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
@@ -77,11 +83,11 @@
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
                                "tp1_done":  false,
                                "fees_usd":  0.56149614222317012,
-                               "funding_usd":  0,
+                               "funding_usd":  0.2082328847,
                                "legs":  [
 
                                         ],
-                               "mfe_px":  92.96,
+                               "mfe_px":  96.63,
                                "mae_px":  91.48,
                                "thesis":  {
                                               "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
@@ -112,17 +118,17 @@
                   "total_funding_usd":  32.6,
                   "realized_pnl_usd":  -1182.77
               },
-    "last_check_utc":  "2026-12-24 14:16",
+    "last_check_utc":  "2026-12-24 19:59",
     "auto":  {
                  "schema":  1,
                  "engine":  "v2-combo",
-                 "last_1m_ts":  1798093920000,
+                 "last_1m_ts":  1798142280000,
                  "last_4h_ts":  1798056000000,
                  "halt_day_utc":  null,
                  "soft_dd":  true,
                  "next_trade_id":  75,
-                 "ticks_since_viz":  2,
+                 "ticks_since_viz":  0,
                  "last_daily_summary_day":  "2026-12-23",
-                 "last_tick_utc":  "2026-12-24 14:16"
+                 "last_tick_utc":  "2026-12-24 19:59"
              }
 }
