@@ -10,8 +10,8 @@
                  "max_drawdown_soft_pct":  16,
                  "max_drawdown_hard_pct":  35
              },
-    "balance_usd":  8847.74,
-    "equity_usd":  8884.4,
+    "balance_usd":  8880.4,
+    "equity_usd":  8946.58,
     "peak_equity_usd":  10269.04,
     "day_start_equity_usd":  8888.65,
     "day_start_date_utc":  "2026-12-25",
@@ -34,7 +34,7 @@
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
                                "tp1_done":  true,
                                "fees_usd":  1.428737152301536,
-                               "funding_usd":  0.3458954591106,
+                               "funding_usd":  0.4047409746093,
                                "legs":  [
                                             {
                                                 "part":  "TP1",
@@ -70,10 +70,10 @@
                                "id":  "T74",
                                "symbol":  "AAVE-USDT",
                                "side":  "long",
-                               "qty":  11.0287,
+                               "qty":  5.51435,
                                "qty_initial":  11.0287,
                                "entry_price":  92.567762,
-                               "stop":  88.57,
+                               "stop":  92.567762,
                                "stop0":  88.57,
                                "tp1":  98.564405,
                                "entry_utc":  "2026-12-24 00:21",
@@ -81,13 +81,19 @@
                                "risk_usd":  44.09,
                                "notional_usd":  1020.9,
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
-                               "tp1_done":  false,
-                               "fees_usd":  0.56149614222317012,
-                               "funding_usd":  0.27688786564400003,
+                               "tp1_done":  true,
+                               "fees_usd":  0.86043138691463272,
+                               "funding_usd":  0.327702821468,
                                "legs":  [
-
+                                            {
+                                                "part":  "TP1",
+                                                "qty":  5.51435,
+                                                "price":  98.564405,
+                                                "utc":  "2026-12-25 10:30",
+                                                "pnl":  33.07
+                                            }
                                         ],
-                               "mfe_px":  96.63,
+                               "mfe_px":  99.18,
                                "mae_px":  91.48,
                                "thesis":  {
                                               "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
@@ -118,17 +124,17 @@
                   "total_funding_usd":  32.6,
                   "realized_pnl_usd":  -1182.77
               },
-    "last_check_utc":  "2026-12-25 04:50",
+    "last_check_utc":  "2026-12-25 11:57",
     "auto":  {
                  "schema":  1,
                  "engine":  "v2-combo",
-                 "last_1m_ts":  1798174140000,
-                 "last_4h_ts":  1798156800000,
+                 "last_1m_ts":  1798199760000,
+                 "last_4h_ts":  1798171200000,
                  "halt_day_utc":  null,
                  "soft_dd":  true,
                  "next_trade_id":  75,
-                 "ticks_since_viz":  2,
+                 "ticks_since_viz":  0,
                  "last_daily_summary_day":  "2026-12-24",
-                 "last_tick_utc":  "2026-12-25 04:50"
+                 "last_tick_utc":  "2026-12-25 11:57"
              }
 }
