@@ -10,11 +10,11 @@
                  "max_drawdown_soft_pct":  16,
                  "max_drawdown_hard_pct":  35
              },
-    "balance_usd":  8880.3,
-    "equity_usd":  8920.16,
+    "balance_usd":  8878.46,
+    "equity_usd":  8901.63,
     "peak_equity_usd":  10269.04,
-    "day_start_equity_usd":  8888.65,
-    "day_start_date_utc":  "2026-12-25",
+    "day_start_equity_usd":  8921.1,
+    "day_start_date_utc":  "2026-12-26",
     "trading_halted":  false,
     "open_positions":  [
                            {
@@ -34,7 +34,7 @@
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
                                "tp1_done":  true,
                                "fees_usd":  1.428737152301536,
-                               "funding_usd":  0.4802189445081,
+                               "funding_usd":  0.56812549358809994,
                                "legs":  [
                                             {
                                                 "part":  "TP1",
@@ -83,7 +83,7 @@
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
                                "tp1_done":  true,
                                "fees_usd":  0.86043138691463272,
-                               "funding_usd":  0.3532397211745,
+                               "funding_usd":  0.3506044133095,
                                "legs":  [
                                             {
                                                 "part":  "TP1",
@@ -114,6 +114,49 @@
                                                              "atrCapLong":  true
                                                          }
                                           }
+                           },
+                           {
+                               "id":  "T75",
+                               "symbol":  "ADA-USDT",
+                               "side":  "long",
+                               "qty":  24664.6953,
+                               "qty_initial":  24664.6953,
+                               "entry_price":  0.129439,
+                               "stop":  0.127633,
+                               "stop0":  0.127633,
+                               "tp1":  0.132148,
+                               "entry_utc":  "2026-12-26 02:59",
+                               "entry_ts":  1798253995372,
+                               "risk_usd":  44.54,
+                               "notional_usd":  3192.57,
+                               "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
+                               "tp1_done":  false,
+                               "fees_usd":  1.75591298041035,
+                               "funding_usd":  0,
+                               "legs":  [
+
+                                        ],
+                               "mfe_px":  0.129439,
+                               "mae_px":  0.129439,
+                               "thesis":  {
+                                              "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                                              "regime":  "BTC 4h up; ADA-USDT 4h up; F\u0026G 15",
+                                              "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-25 20:00 UTC",
+                                              "indicators":  "RSI 53.1, ATR 2.2% (кэп 3%), фандинг 4.8E-05/8ч",
+                                              "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                                              "riskPlan":  "вход ~0.129439, стоп 0.127633 (2.2%), TP1 0.132148 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44.54",
+                                              "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                                              "checks":  {
+                                                             "setupA":  true,
+                                                             "btcFilter":  true,
+                                                             "flatMode":  true,
+                                                             "atrCap":  true,
+                                                             "funding":  true,
+                                                             "fearGreed":  true,
+                                                             "btcMom5d":  true,
+                                                             "atrCapLong":  true
+                                                         }
+                                          }
                            }
                        ],
     "stats":  {
@@ -124,17 +167,17 @@
                   "total_funding_usd":  32.6,
                   "realized_pnl_usd":  -1182.77
               },
-    "last_check_utc":  "2026-12-25 23:08",
+    "last_check_utc":  "2026-12-26 02:59",
     "auto":  {
                  "schema":  1,
                  "engine":  "v2-combo",
-                 "last_1m_ts":  1798240020000,
-                 "last_4h_ts":  1798214400000,
+                 "last_1m_ts":  1798253880000,
+                 "last_4h_ts":  1798228800000,
                  "halt_day_utc":  null,
                  "soft_dd":  true,
-                 "next_trade_id":  75,
-                 "ticks_since_viz":  2,
-                 "last_daily_summary_day":  "2026-12-24",
-                 "last_tick_utc":  "2026-12-25 23:08"
+                 "next_trade_id":  76,
+                 "ticks_since_viz":  0,
+                 "last_daily_summary_day":  "2026-12-25",
+                 "last_tick_utc":  "2026-12-26 02:59"
              }
 }
