@@ -3821,5 +3821,172 @@
                                       "atrCapLong":  true
                                   }
                    }
+    },
+    {
+        "id":  "T73",
+        "sym":  "LINK-USDT",
+        "side":  "long",
+        "result":  "win",
+        "entryUtc":  "2026-12-24 00:21",
+        "entryDay":  "2026-12-24",
+        "entryTs":  1798071679867,
+        "entry":  7.729318,
+        "qty":  221.2042,
+        "exitUtc":  "2026-12-26 03:59",
+        "exitDay":  "2026-12-26",
+        "exitTs":  1798257540000,
+        "exitPx":  7.927473,
+        "exitReason":  "trail-ema20",
+        "legs":  [
+                     {
+                         "part":  "TP1",
+                         "qty":  110.6021,
+                         "price":  8.028295,
+                         "utc":  "2026-12-24 15:10",
+                         "pnl":  33.07
+                     },
+                     {
+                         "part":  "runner",
+                         "qty":  110.6021,
+                         "price":  7.826651,
+                         "utc":  "2026-12-26 03:59",
+                         "pnl":  10.77
+                     }
+                 ],
+        "pnlUsd":  41.37,
+        "rMultiple":  0.94,
+        "riskUsd":  44.09,
+        "fees":  1.9,
+        "funding":  0.57,
+        "mfePx":  8.1,
+        "maePx":  7.688,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; LINK-USDT 4h up; F\u0026G 13",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-23 20:00 UTC",
+                       "indicators":  "RSI 51.4, ATR 2.15% (кэп 3%), фандинг 0.0001/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~7.729318, стоп 7.53 (2.33%), TP1 8.028295 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44.09",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
+    },
+    {
+        "id":  "T74",
+        "sym":  "AAVE-USDT",
+        "side":  "long",
+        "result":  "win",
+        "entryUtc":  "2026-12-24 00:21",
+        "entryDay":  "2026-12-24",
+        "entryTs":  1798071679867,
+        "entry":  92.567762,
+        "qty":  11.0287,
+        "exitUtc":  "2026-12-26 03:59",
+        "exitDay":  "2026-12-26",
+        "exitTs":  1798257540000,
+        "exitPx":  96.17813,
+        "exitReason":  "trail-ema20",
+        "legs":  [
+                     {
+                         "part":  "TP1",
+                         "qty":  5.51435,
+                         "price":  98.564405,
+                         "utc":  "2026-12-25 10:30",
+                         "pnl":  33.07
+                     },
+                     {
+                         "part":  "runner",
+                         "qty":  5.51435,
+                         "price":  93.791854,
+                         "utc":  "2026-12-26 03:59",
+                         "pnl":  6.75
+                     }
+                 ],
+        "pnlUsd":  38.32,
+        "rMultiple":  0.87,
+        "riskUsd":  44.09,
+        "fees":  1.14,
+        "funding":  0.35,
+        "mfePx":  99.61,
+        "maePx":  91.48,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; AAVE-USDT 4h up; F\u0026G 13",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-23 20:00 UTC",
+                       "indicators":  "RSI 51.2, ATR 2.39% (кэп 3%), фандинг -2.6E-05/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~92.567762, стоп 88.57 (4.05%), TP1 98.564405 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44.09",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
+    },
+    {
+        "id":  "T75",
+        "sym":  "ADA-USDT",
+        "side":  "long",
+        "result":  "loss",
+        "entryUtc":  "2026-12-26 02:59",
+        "entryDay":  "2026-12-26",
+        "entryTs":  1798253995372,
+        "entry":  0.129439,
+        "qty":  24664.6953,
+        "exitUtc":  "2026-12-26 04:02",
+        "exitDay":  "2026-12-26",
+        "exitTs":  1798257720000,
+        "exitPx":  0.127569,
+        "exitReason":  "stop",
+        "legs":  [
+                     {
+                         "part":  "stop",
+                         "qty":  24664.6953,
+                         "price":  0.127569,
+                         "utc":  "2026-12-26 04:02",
+                         "pnl":  -46.12
+                     }
+                 ],
+        "pnlUsd":  -49.61,
+        "rMultiple":  -1.11,
+        "riskUsd":  44.54,
+        "fees":  3.49,
+        "funding":  0,
+        "mfePx":  0.1296,
+        "maePx":  0.1277,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; ADA-USDT 4h up; F\u0026G 15",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-25 20:00 UTC",
+                       "indicators":  "RSI 53.1, ATR 2.2% (кэп 3%), фандинг 4.8E-05/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~0.129439, стоп 0.127633 (2.2%), TP1 0.132148 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44.54",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
     }
 ]
