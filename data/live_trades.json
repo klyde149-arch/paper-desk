@@ -4039,5 +4039,56 @@
                                       "atrCapLong":  true
                                   }
                    }
+    },
+    {
+        "id":  "T77",
+        "sym":  "BTC-USDT",
+        "side":  "long",
+        "result":  "loss",
+        "entryUtc":  "2026-12-29 01:13",
+        "entryDay":  "2026-12-29",
+        "entryTs":  1798506785040,
+        "entry":  49112.02919,
+        "qty":  0.0361,
+        "exitUtc":  "2026-12-29 15:22",
+        "exitDay":  "2026-12-29",
+        "exitTs":  1798557720000,
+        "exitPx":  47868.8536,
+        "exitReason":  "stop",
+        "legs":  [
+                     {
+                         "part":  "stop",
+                         "qty":  0.0361,
+                         "price":  47868.8536,
+                         "utc":  "2026-12-29 15:22",
+                         "pnl":  -44.88
+                     }
+                 ],
+        "pnlUsd":  -46.87,
+        "rMultiple":  -1.07,
+        "riskUsd":  44,
+        "fees":  1.93,
+        "funding":  0.06,
+        "mfePx":  49280.5,
+        "maePx":  47989.4,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; BTC-USDT 4h up; F\u0026G 12",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-28 20:00 UTC",
+                       "indicators":  "RSI 52.3, ATR 1.62% (кэп 3%), фандинг 4.6E-05/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~49112.02919, стоп 47892.8 (2.25%), TP1 50940.872975 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
     }
 ]
