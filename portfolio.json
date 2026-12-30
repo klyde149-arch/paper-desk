@@ -10,8 +10,8 @@
                  "max_drawdown_soft_pct":  16,
                  "max_drawdown_hard_pct":  35
              },
-    "balance_usd":  8705.94,
-    "equity_usd":  8690.17,
+    "balance_usd":  8703.83,
+    "equity_usd":  8710.76,
     "peak_equity_usd":  10269.04,
     "day_start_equity_usd":  8688.83,
     "day_start_date_utc":  "2026-12-30",
@@ -34,11 +34,11 @@
                                "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
                                "tp1_done":  false,
                                "fees_usd":  0.881734228926397,
-                               "funding_usd":  0.47727579131,
+                               "funding_usd":  0.63773549372999994,
                                "legs":  [
 
                                         ],
-                               "mfe_px":  60.444,
+                               "mfe_px":  60.904,
                                "mae_px":  58.61,
                                "thesis":  {
                                               "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
@@ -47,6 +47,92 @@
                                               "indicators":  "RSI 52.3, ATR 1.67% (кэп 3%), фандинг 8.5E-05/8ч",
                                               "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
                                               "riskPlan":  "вход ~59.971986, стоп 58.326 (2.92%), TP1 62.440965 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44",
+                                              "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                                              "checks":  {
+                                                             "setupA":  true,
+                                                             "btcFilter":  true,
+                                                             "flatMode":  true,
+                                                             "atrCap":  true,
+                                                             "funding":  true,
+                                                             "fearGreed":  true,
+                                                             "btcMom5d":  true,
+                                                             "atrCapLong":  true
+                                                         }
+                                          }
+                           },
+                           {
+                               "id":  "T80",
+                               "symbol":  "BTC-USDT",
+                               "side":  "long",
+                               "qty":  0.0452,
+                               "qty_initial":  0.0452,
+                               "entry_price":  48639.18738,
+                               "stop":  47675.2,
+                               "stop0":  47675.2,
+                               "tp1":  50085.16845,
+                               "entry_utc":  "2026-12-30 10:21",
+                               "entry_ts":  1798626074170,
+                               "risk_usd":  43.57,
+                               "notional_usd":  2198.49,
+                               "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
+                               "tp1_done":  false,
+                               "fees_usd":  1.2091701982667997,
+                               "funding_usd":  0,
+                               "legs":  [
+
+                                        ],
+                               "mfe_px":  48639.18738,
+                               "mae_px":  48639.18738,
+                               "thesis":  {
+                                              "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                                              "regime":  "BTC 4h up; BTC-USDT 4h up; F\u0026G 10",
+                                              "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-30 04:00 UTC",
+                                              "indicators":  "RSI 50.6, ATR 1.56% (кэп 3%), фандинг 0.0001/8ч",
+                                              "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                                              "riskPlan":  "вход ~48639.18738, стоп 47675.2 (1.9%), TP1 50085.16845 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $43.57",
+                                              "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                                              "checks":  {
+                                                             "setupA":  true,
+                                                             "btcFilter":  true,
+                                                             "flatMode":  true,
+                                                             "atrCap":  true,
+                                                             "funding":  true,
+                                                             "fearGreed":  true,
+                                                             "btcMom5d":  true,
+                                                             "atrCapLong":  true
+                                                         }
+                                          }
+                           },
+                           {
+                               "id":  "T81",
+                               "symbol":  "ETH-USDT",
+                               "side":  "long",
+                               "qty":  0.8523,
+                               "qty_initial":  0.8523,
+                               "entry_price":  1574.702269,
+                               "stop":  1523.58,
+                               "stop0":  1523.58,
+                               "tp1":  1651.385672,
+                               "entry_utc":  "2026-12-30 10:21",
+                               "entry_ts":  1798626074170,
+                               "risk_usd":  43.57,
+                               "notional_usd":  1342.12,
+                               "runner_plan":  "TP1 1.5R закрыть 50% → стоп в БУ → трейл: выход по закрытию 4h за EMA20",
+                               "tp1_done":  false,
+                               "fees_usd":  0.73816530912778489,
+                               "funding_usd":  0,
+                               "legs":  [
+
+                                        ],
+                               "mfe_px":  1574.702269,
+                               "mae_px":  1574.702269,
+                               "thesis":  {
+                                              "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                                              "regime":  "BTC 4h up; ETH-USDT 4h up; F\u0026G 10",
+                                              "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-30 04:00 UTC",
+                                              "indicators":  "RSI 55, ATR 1.7% (кэп 3%), фандинг 0.0001/8ч",
+                                              "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                                              "riskPlan":  "вход ~1574.702269, стоп 1523.58 (3.21%), TP1 1651.385672 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $43.57",
                                               "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
                                               "checks":  {
                                                              "setupA":  true,
@@ -69,17 +155,17 @@
                   "total_funding_usd":  34.03,
                   "realized_pnl_usd":  -1292.77
               },
-    "last_check_utc":  "2026-12-30 02:54",
+    "last_check_utc":  "2026-12-30 10:21",
     "auto":  {
                  "schema":  1,
                  "engine":  "v2-combo",
-                 "last_1m_ts":  1798599180000,
-                 "last_4h_ts":  1798574400000,
+                 "last_1m_ts":  1798626000000,
+                 "last_4h_ts":  1798603200000,
                  "halt_day_utc":  null,
                  "soft_dd":  true,
-                 "next_trade_id":  80,
-                 "ticks_since_viz":  1,
+                 "next_trade_id":  82,
+                 "ticks_since_viz":  0,
                  "last_daily_summary_day":  "2026-12-29",
-                 "last_tick_utc":  "2026-12-30 02:54"
+                 "last_tick_utc":  "2026-12-30 10:21"
              }
 }
