@@ -4257,5 +4257,114 @@
                                       "atrCapLong":  true
                                   }
                    }
+    },
+    {
+        "id":  "T83",
+        "sym":  "BNB-USDT",
+        "side":  "long",
+        "result":  "loss",
+        "entryUtc":  "2027-01-01 06:54",
+        "entryDay":  "2027-01-01",
+        "entryTs":  1798786453885,
+        "entry":  463.458996,
+        "qty":  9.6776,
+        "exitUtc":  "2027-01-01 21:09",
+        "exitDay":  "2027-01-01",
+        "exitTs":  1798837740000,
+        "exitPx":  458.67055,
+        "exitReason":  "stop",
+        "legs":  [
+                     {
+                         "part":  "stop",
+                         "qty":  9.6776,
+                         "price":  458.67055,
+                         "utc":  "2027-01-01 21:09",
+                         "pnl":  -46.34
+                     }
+                 ],
+        "pnlUsd":  -52.11,
+        "rMultiple":  -1.18,
+        "riskUsd":  44.12,
+        "fees":  4.91,
+        "funding":  0.87,
+        "mfePx":  466.19,
+        "maePx":  459.06,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; BNB-USDT 4h up; F\u0026G 19",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2027-01-01 00:00 UTC",
+                       "indicators":  "RSI 52.2, ATR 1.32% (кэп 3%), фандинг 0.0001/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~463.458996, стоп 458.9 (1.39%), TP1 470.29749 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $44.12",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
+    },
+    {
+        "id":  "T81",
+        "sym":  "ETH-USDT",
+        "side":  "long",
+        "result":  "win",
+        "entryUtc":  "2026-12-30 10:21",
+        "entryDay":  "2026-12-30",
+        "entryTs":  1798626074170,
+        "entry":  1574.702269,
+        "qty":  0.8523,
+        "exitUtc":  "2027-01-01 21:18",
+        "exitDay":  "2027-01-01",
+        "exitTs":  1798838280000,
+        "exitPx":  1612.650295,
+        "exitReason":  "be-stop",
+        "legs":  [
+                     {
+                         "part":  "TP1",
+                         "qty":  0.42615,
+                         "price":  1651.385672,
+                         "utc":  "2026-12-31 01:00",
+                         "pnl":  32.68
+                     },
+                     {
+                         "part":  "runner-be",
+                         "qty":  0.42615,
+                         "price":  1573.914918,
+                         "utc":  "2027-01-01 21:18",
+                         "pnl":  -0.34
+                     }
+                 ],
+        "pnlUsd":  30.35,
+        "rMultiple":  0.7,
+        "riskUsd":  43.57,
+        "fees":  1.49,
+        "funding":  0.5,
+        "mfePx":  1659.57,
+        "maePx":  1549.07,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; ETH-USDT 4h up; F\u0026G 10",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-30 04:00 UTC",
+                       "indicators":  "RSI 55, ATR 1.7% (кэп 3%), фандинг 0.0001/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~1574.702269, стоп 1523.58 (3.21%), TP1 1651.385672 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $43.57",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
     }
 ]
