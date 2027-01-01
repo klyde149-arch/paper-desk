@@ -4199,5 +4199,63 @@
                                       "atrCapLong":  true
                                   }
                    }
+    },
+    {
+        "id":  "T80",
+        "sym":  "BTC-USDT",
+        "side":  "long",
+        "result":  "win",
+        "entryUtc":  "2026-12-30 10:21",
+        "entryDay":  "2026-12-30",
+        "entryTs":  1798626074170,
+        "entry":  48639.18738,
+        "qty":  0.0452,
+        "exitUtc":  "2026-12-31 19:59",
+        "exitDay":  "2026-12-31",
+        "exitTs":  1798747140000,
+        "exitPx":  49692.53702,
+        "exitReason":  "trail-ema20",
+        "legs":  [
+                     {
+                         "part":  "TP1",
+                         "qty":  0.0226,
+                         "price":  50085.16845,
+                         "utc":  "2026-12-30 23:37",
+                         "pnl":  32.68
+                     },
+                     {
+                         "part":  "runner",
+                         "qty":  0.0226,
+                         "price":  49299.90559,
+                         "utc":  "2026-12-31 19:59",
+                         "pnl":  14.93
+                     }
+                 ],
+        "pnlUsd":  44.63,
+        "rMultiple":  1.02,
+        "riskUsd":  43.57,
+        "fees":  2.44,
+        "funding":  0.53,
+        "mfePx":  51710.8,
+        "maePx":  48166.7,
+        "thesis":  {
+                       "setup":  "A — трендовый откат (АВТОВХОД v2, все 6 ворот пройдены)",
+                       "regime":  "BTC 4h up; BTC-USDT 4h up; F\u0026G 10",
+                       "structure":  "откат к зоне EMA20–50 4h, триггер-бар на закрытии 2026-12-30 04:00 UTC",
+                       "indicators":  "RSI 50.6, ATR 1.56% (кэп 3%), фандинг 0.0001/8ч",
+                       "trigger":  "закрытый 4h-бар: возврат за EMA20 после отката (сетап A)",
+                       "riskPlan":  "вход ~48639.18738, стоп 47675.2 (1.9%), TP1 50085.16845 = 1.5R (закрыть 50%), затем БУ + трейл EMA20 4h; риск $43.57",
+                       "invalidation":  "касание стопа (по 1m); слом структуры отменяет раннер по закрытию 4h за EMA20",
+                       "checks":  {
+                                      "setupA":  true,
+                                      "btcFilter":  true,
+                                      "flatMode":  true,
+                                      "atrCap":  true,
+                                      "funding":  true,
+                                      "fearGreed":  true,
+                                      "btcMom5d":  true,
+                                      "atrCapLong":  true
+                                  }
+                   }
     }
 ]
